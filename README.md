@@ -24,7 +24,7 @@ pip install mollie-api-python
 
 ## الكلمات اللي بتضيفها
 
-**5220 عنصراً عربياً** (الدوال: 3337، الثوابت: 1883).
+**5209 عنصراً عربياً** (الدوال: 3326، الثوابت: 1883).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -332,17 +332,6 @@ pip install mollie-api-python
 | `مولي_ابي_وبجيكتس_ونبوردينج_ونبوردينج_هل_ين_ريفيو` | `mollie.api.objects.onboarding.Onboarding.is_in_review` | دالة |
 | `مولي_ابي_وبجيكتس_يسوير_يسوير` | `mollie.api.objects.issuer.Issuer` | دالة |
 | `مولي_ابي_وبجيكتس_ينفويك_ينفويك` | `mollie.api.objects.invoice.Invoice` | دالة |
-| `مولي_اكاونتس_اكاونتس` | `mollie.accounts.Accounts` | دالة |
-| `مولي_اكاونتس_اكاونتس_إنشاء_اكاونت` | `mollie.accounts.Accounts.create_account` | دالة |
-| `مولي_اكاونتس_اكاونتس_إنشاء_اكاونت_اسينك` | `mollie.accounts.Accounts.create_account_async` | دالة |
-| `مولي_اكاونتس_اكاونتس_جلب` | `mollie.accounts.Accounts.get` | دالة |
-| `مولي_اكاونتس_اكاونتس_جلب_اسينك` | `mollie.accounts.Accounts.get_async` | دالة |
-| `مولي_اكاونتس_اكاونتس_جلب_اكاونت` | `mollie.accounts.Accounts.get_account` | دالة |
-| `مولي_اكاونتس_اكاونتس_جلب_اكاونت_اسينك` | `mollie.accounts.Accounts.get_account_async` | دالة |
-| `مولي_اكاونتس_اكاونتس_قائمة` | `mollie.accounts.Accounts.list` | دالة |
-| `مولي_اكاونتس_اكاونتس_قائمة_اسينك` | `mollie.accounts.Accounts.list_async` | دالة |
-| `مولي_اكاونتس_اكاونتس_قائمة_اكاونتس` | `mollie.accounts.Accounts.list_accounts` | دالة |
-| `مولي_اكاونتس_اكاونتس_قائمة_اكاونتس_اسينك` | `mollie.accounts.Accounts.list_accounts_async` | دالة |
 | `مولي_باسيسدك_أساس_SDK` | `mollie.basesdk.BaseSDK` | دالة |
 | `مولي_باسيسدك_أساس_SDK_دو_ريكويست` | `mollie.basesdk.BaseSDK.do_request` | دالة |
 | `مولي_باسيسدك_أساس_SDK_دو_ريكويست_اسينك` | `mollie.basesdk.BaseSDK.do_request_async` | دالة |
