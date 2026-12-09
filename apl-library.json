@@ -1,20 +1,20 @@
 {
-  "name": "mollie_api_python",
-  "package": "mollie-api-python",
-  "version": "1.0.0",
-  "title": "مكتبة mollie_api_python — مكتبة mollie للغة APL للغة APL",
-  "description": "مكتبة mollie للغة APL. كلمات عربية للغة APL تلف حزمة mollie.",
-  "entry": "mollie_api_python_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mollie-api-python"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mollie_api_python"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mollie_api_python"
+ "name": "mollie_api_python",
+ "package": "mollie-api-python",
+ "version": "1.0.0",
+ "title": "مكتبة mollie_api_python للغة APL",
+ "description": "مكتبة mollie للغة APL. كلمات عربية للغة APL تلف حزمة mollie.",
+ "entry": "mollie_api_python_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mollie-api-python"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mollie_api_python"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mollie_api_python"
 }
